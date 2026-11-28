@@ -1,32 +1,31 @@
-<img src="assets/hero.svg" width="100%" alt="Your name. Software developer. Replace this with your introduction.">
+<img src="assets/hero.svg" width="100%" alt="Rutuja Khandagale. Software Developer.">
 
-**Your name** · Software Developer
+**Rutuja Khandagale** · Software Developer
 
-Write two short sentences about what you build and who it helps. Use only information you can support with real work.
+Computer Science & Engineering student building responsive web applications with React.js, REST APIs, and modern backend tools. Focused on writing clean, reliable code across frontend interfaces and data-driven APIs.
 
-[Portfolio](https://example.com) · [LinkedIn](https://www.linkedin.com/in/YOUR-USERNAME) · [Email](mailto:you@example.com)
+[LinkedIn](https://www.linkedin.com/in/rutuja-khandagale/) · [Email](mailto:rutujakhandagale22@gmail.com)
 
 ### Tech stack
 
 <picture>
   <source media="(max-width:640px)" srcset="assets/tech-stack-mobile.svg">
-  <img src="assets/tech-stack.svg" width="100%" alt="Example technology selection. Keep only the tools you actually use.">
+  <img src="assets/tech-stack.svg" width="100%" alt="Tech stack: C, C++, Java, Python, SQL, JavaScript, TypeScript, React, Node.js, HTML5, CSS3, Tailwind CSS, FastAPI, MongoDB, Git, GitHub, Postman, Docker, and AWS.">
 </picture>
-
-<!-- This is a sample stack. Remove tools you do not use and update the image alt text. -->
 
 ### Selected work
 
 | Project | What it does | Explore |
 | --- | --- | --- |
-| Your first project | The problem, what you built and its current status. | [Source](https://github.com/YOUR-USERNAME/YOUR-REPO) |
-| Your second project | One useful feature and your specific contribution. | [Source](https://github.com/YOUR-USERNAME/YOUR-REPO) |
-| Your third project | Label personal demos and unfinished work accurately. | [Source](https://github.com/YOUR-USERNAME/YOUR-REPO) |
+| trao-ai-interview-prep-kit | AI Interview Prep Kit full-stack engineering assessment built with TypeScript. | [Source](https://github.com/Rutujak222/trao-ai-interview-prep-kit) |
+| employee-attendance-analytics-api | Employee Attendance and Analytics API built using FastAPI and MongoDB. | [Source](https://github.com/Rutujak222/employee-attendance-analytics-api) |
+| employee-management-mini-app | Employee Management Application built with Node.js, HTML, CSS, JavaScript, and Local JSON. | [Source](https://github.com/Rutujak222/employee-management-mini-app) |
 
 ### About me
 
-Add your confirmed education, current work and relevant community roles here. Remove this section if you prefer.
+- **B.Tech in Computer Science & Engineering** — DKTE Society's Textile & Engineering Institute, Ichalkaranji (2023 – 2026)
+- **Diploma in Computer Engineering** — Government Polytechnic, Miraj (2020 – 2023)
 
-<img src="assets/footer.svg" width="100%" alt="Let’s build something useful.">
+<img src="assets/footer.svg" width="100%" alt="Rutuja Khandagale — Open to software development opportunities.">
 
-[Contact me](mailto:you@example.com)
+[Contact me](mailto:rutujakhandagale22@gmail.com)
