@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img"><title>Let’s build something useful. Add your contact link below.</title><rect width="1200" height="180" rx="20" fill="#241524"/><text x="55" y="60" fill="#f2eadb" font-family="Arial,Helvetica,sans-serif" font-size="32">LET’S BUILD SOMETHING USEFUL.</text><text x="55" y="115" fill="#e7a1bf" font-family="Arial,Helvetica,sans-serif" font-size="22">Add your preferred public contact link below.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="100%" role="img" aria-label="Rutuja Khandagale - Open to software development opportunities">
+  <defs>
+    <linearGradient id="footer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#191321" />
+      <stop offset="50%" stop-color="#2b172c" />
+      <stop offset="100%" stop-color="#191321" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="160" rx="20" fill="url(#footer-grad)" />
+  <text x="600" y="76" text-anchor="middle" fill="#f8f5f9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="600">Rutuja Khandagale</text>
+  <text x="600" y="114" text-anchor="middle" fill="#c9a7b5" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="18">Open to software development opportunities · Let’s build something useful.</text>
+</svg>
